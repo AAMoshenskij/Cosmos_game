@@ -88,4 +88,4 @@
 Выполнил студент группы М8О-406Б-22 Мошенский Андрей Александрович
 
 ## Видео
-Посмотреть видео игры можно по [ссылке](https://drive.google.com/file/d/190I5BKQG4mSbhjhi-DOH8Ys-fgjpLc2g/view?usp=drive_link)
+Посмотреть видео игры можно по [ссылке](https://drive.google.com/file/d/1kjOZX6RHy1qJWXoX5K1h3g7H08I4FvMt/view?usp=sharing)
